@@ -1,0 +1,55 @@
+.cn0{min-height:100%;display:block;color:var(--color-002);font-family:GeistSans, "GeistSans Fallback";font-size:14px;font-weight:400;font-style:normal;line-height:21px;letter-spacing:normal;word-spacing:0px;text-align:start;text-transform:none;white-space:normal;word-break:normal;overflow-wrap:normal;text-indent:0px;text-shadow:none;font-variant-caps:normal;font-feature-settings:normal;list-style-position:outside;writing-mode:horizontal-tb;direction:ltr;background-color:var(--surface-2)}
+
+@media (min-width: 572px) and (max-width: 1024px) {
+.cn0{font-size:18.2237px;line-height:27.3356px}
+}
+[data-ditto-id="style-div-66"]{background-image:url("/assets/cloned/images/0dd88ee6c8aa.webp")}
+@media (max-width: 571px) {
+[data-ditto-id="style-div-66"]{background-image:url("/assets/cloned/images/5720a7ee2741.webp")}
+}
+@media (min-width: 572px) and (max-width: 1024px) {
+[data-ditto-id="style-div-66"]{background-image:url("/assets/cloned/images/5720a7ee2741.webp")}
+}
+[data-ditto-id="style-div-22"]{background-image:linear-gradient(rgba(2, 2, 2, 0) 66.79%, rgb(2, 2, 2) 100%), url("/assets/cloned/images/3846283e02b8.webp")}
+@media (max-width: 571px) {
+[data-ditto-id="style-div-22"]{background-image:linear-gradient(rgba(2, 2, 2, 0) 66.79%, rgb(2, 2, 2) 100%), url("/assets/cloned/images/6500354e7972.webp")}
+}
+[data-ditto-id="style-div-67"]{background-image:linear-gradient(rgba(2, 2, 2, 0) 66.79%, rgb(2, 2, 2) 100%), url("/assets/cloned/images/b16667db62d6.webp")}
+@media (max-width: 571px) {
+[data-ditto-id="style-div-67"]{background-image:linear-gradient(rgba(2, 2, 2, 0) 66.79%, rgb(2, 2, 2) 100%), url("/assets/cloned/images/5e7ea95a37fe.webp")}
+}
+[data-ditto-id="style-span-110"]::placeholder{color:rgb(111, 110, 120)}
+[data-ditto-id="style-span-23"]::placeholder{color:rgb(111, 110, 120)}
+[data-ditto-id="style-span-11"]::placeholder{color:rgb(111, 110, 120)}
+/* Stage 4 — interaction states (hover/focus + eased transitions) */
+[data-ditto-id="style-icon"]{transition:0.3s cubic-bezier(0.4, 0, 0.2, 1)}
+[data-ditto-id="interaction-div"]{transition:transform 0.3s cubic-bezier(0.4, 0, 0.2, 1), translate 0.3s cubic-bezier(0.4, 0, 0.2, 1), scale 0.3s cubic-bezier(0.4, 0, 0.2, 1), rotate 0.3s cubic-bezier(0.4, 0, 0.2, 1)}
+[data-ditto-id="style-span-110"]{transition:border 0.2s, box-shadow 0.2s}
+[data-ditto-id="style-span-23"]{transition:border 0.2s, box-shadow 0.2s}
+[data-ditto-id="style-span-11"]{transition:border 0.2s, box-shadow 0.2s}
+[data-ditto-id="style-span-61"]{transition:0.3s cubic-bezier(0.4, 0, 0.2, 1)}
+[data-ditto-id="style-span-111"]{transition:transform 0.3s cubic-bezier(0.4, 0, 0.2, 1), translate 0.3s cubic-bezier(0.4, 0, 0.2, 1), scale 0.3s cubic-bezier(0.4, 0, 0.2, 1), rotate 0.3s cubic-bezier(0.4, 0, 0.2, 1)}
+[data-ditto-id="style-span-68"]{transition:0.15s cubic-bezier(0.4, 0, 0.2, 1)}
+[data-ditto-id="style-span-112"]{transition:0.15s cubic-bezier(0.4, 0, 0.2, 1)}
+[data-ditto-id="style-span-113"]{transition:0.2s cubic-bezier(0.4, 0, 0.2, 1)}
+[data-ditto-id="style-span-97"]{transition:0.2s cubic-bezier(0.4, 0, 0.2, 1)}
+[data-ditto-id="style-span"]{transition:0.2s cubic-bezier(0.4, 0, 0.2, 1)}
+[data-ditto-id="style-icon"]:hover{box-shadow:rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.63682 0.148817 0.119068 / 0.467402) 0px 10px 15px -3px, oklab(0.63682 0.148817 0.119068 / 0.467402) 0px 4px 6px -4px}
+[data-ditto-id="style-span-68"]:hover{background-color:oklab(0.999994 0.0000455678 0.0000200868 / 0.5);color:lab(7.78201 -0.0000149012 0);text-decoration-color:lab(7.78201 -0.0000149012 0)}
+[data-ditto-id="style-span-112"]:hover{background-color:oklab(0.999994 0.0000455678 0.0000200868 / 0.5);color:lab(7.78201 -0.0000149012 0);text-decoration-color:lab(7.78201 -0.0000149012 0)}
+[data-ditto-id="style-span-113"]:hover{background-color:lab(65.9269 -0.832707 -8.17473)}
+[data-ditto-id="style-span-97"]:hover{background-color:lab(65.9269 -0.832707 -8.17473)}
+[data-ditto-id="style-span"]:hover{background-color:lab(65.9269 -0.832707 -8.17473)}
+[data-ditto-id="style-span-61"]:hover{box-shadow:rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.63682 0.148817 0.119068 / 0.355064) 0px 10px 15px -3px, oklab(0.63682 0.148817 0.119068 / 0.355064) 0px 4px 6px -4px}
+[data-ditto-id="style-icon"]:focus{box-shadow:rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.63682 0.148817 0.119068 / 0.318268) 0px 10px 15px -3px, oklab(0.63682 0.148817 0.119068 / 0.318268) 0px 4px 6px -4px}
+[data-ditto-id="interaction-div"]:focus{outline-style:auto;outline-width:5px}
+[data-ditto-id="style-span-51"]:focus{outline-style:auto;outline-width:5px}
+[data-ditto-id="style-span-114"]:focus{outline-style:auto;outline-width:5px}
+[data-ditto-id="style-span-113"]:focus{background-color:oklab(0.374284 -0.00605332 -0.0334002)}
+[data-ditto-id="style-span-97"]:focus{background-color:oklab(0.374279 -0.00605336 -0.0334004)}
+[data-ditto-id="style-span"]:focus{background-color:oklab(0.372998 -0.00606386 -0.0334453)}
+[data-ditto-id="style-span-110"]:focus{border-bottom-color:rgb(255, 145, 0);border-left-color:rgb(255, 145, 0);border-right-color:rgb(255, 145, 0);border-top-color:rgb(255, 145, 0);box-shadow:rgba(255, 145, 0, 0.533) 0px 0px 0px 2px}
+[data-ditto-id="style-span-23"]:focus{border-bottom-color:rgb(254, 145, 0);border-left-color:rgb(254, 145, 0);border-right-color:rgb(254, 145, 0);border-top-color:rgb(254, 145, 0);box-shadow:rgba(255, 145, 0, 0.53) 0px 0px 0px 1.99222px}
+[data-ditto-id="style-span-11"]:focus{border-bottom-color:rgb(254, 145, 0);border-left-color:rgb(254, 145, 0);border-right-color:rgb(254, 145, 0);border-top-color:rgb(254, 145, 0);box-shadow:rgba(255, 145, 0, 0.53) 0px 0px 0px 1.99216px}
+[data-ditto-id="style-span-61"]:focus{box-shadow:rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.63682 0.148817 0.119068 / 0.208107) 0px 10px 15px -3px, oklab(0.63682 0.148817 0.119068 / 0.208107) 0px 4px 6px -4px}
+[data-ditto-id="style-span-111"]:focus{outline-style:auto;outline-width:5px}
